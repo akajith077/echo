@@ -1,0 +1,16 @@
+import jwt from 'jsonwebtoken'
+
+const generateToken = (userId, res) => {
+    const token = jwt.sign({ userId }, process.env.JWT_SECRET,{
+        expiresIn: "15d"
+    });
+    res.cookie("jwt", token, {   // adding cookie to response
+        maxAge: 15 * 24 * 60 * 1000,
+        httpOnly: true, // xss attacks
+        samesite: "strict", // avoid csrf attacks
+        secure : process.env.NODE_ENV !== "development" //making development as secure
+        
+    }) 
+}
+
+export default generateToken;
