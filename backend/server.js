@@ -26,7 +26,7 @@ const PORT = process.env.PORT;
 const __dirname = path.resolve();
 
 app.use(cors({
-    origin: "http://16.167.197.190:5000",
+    origin: "http://16.171.197.190:5000",
     credentials: true,
 
 }))
