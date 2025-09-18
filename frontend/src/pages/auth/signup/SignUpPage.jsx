@@ -29,7 +29,7 @@ const SignUpPage = () => {
 			try {
 				const res = await fetch(`${baseurl}/api/auth/signup`, {
 					method: "POST",
-					credentials: " include", 
+					credentials: "include", 
 					headers: {
 						"Content-Type": "application/json",
 					},
@@ -120,7 +120,7 @@ const SignUpPage = () => {
 				<div className='flex flex-col lg:w-2/3 gap-2 mt-4'>
 					<p className='text-primary text-lg'>Already have an account?</p>
 					<Link to='/login'>
-						<button className='btn rounded-full btn-primary text-primary btn-outline w-full'>Sign in</button>
+						<button className='btn rounded-full btn-primary hover:bg-secondary text-primary btn-outline w-full'>Sign in</button>
 					</Link>
 				</div>
 			</div>

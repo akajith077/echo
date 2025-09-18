@@ -14,7 +14,7 @@ const HomePage = () => {
     <div className="flex min-h-screen">
       <div className='flex-[4_4_0] mr-auto border-r border-gray-700 relative w-230'>
         {authUser && (
-          <div className="sticky top-0 z-20 bg-black">
+          <div className="sticky top-0 z-20">
             <TopPanel />
           </div>
         )}

@@ -6,9 +6,9 @@ const generateToken = (userId, res) => {
     });
     res.cookie("jwt", token, {   // adding cookie to response
         maxAge: 15 * 24 * 60 * 1000,
-        httpOnly: true, // xss attacks
-        samesite: "strict", // avoid csrf attacks
-        secure : process.env.NODE_ENV !== "development" //making development as secure
+        //httpOnly: true, // xss attacks
+        //samesite: "strict", // avoid csrf attacks
+        //secure : process.env.NODE_ENV !== "development" //making development as secure
         
     }) 
 }

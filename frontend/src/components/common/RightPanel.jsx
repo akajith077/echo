@@ -40,7 +40,7 @@ const queryClient = useQueryClient()
 
 	return (
 		<div className='hidden lg:block mx-2'>
-			<div className='bg-rgb(9,9,11) pt-4 pb-6 border-b border-gray-500 '>
+			<div className='bg-[rgb(25,31,39)] pt-4 pb-6 border-b border-gray-700 '>
 				<p className='font-bold mb-2 ml-2 text-xl'>Suggested</p>
 				<div className='flex justify-around'>
 					{/* item */}
